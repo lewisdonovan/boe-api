@@ -181,3 +181,24 @@ describe('dates', () => {
     expect(() => toCompactDate(new Date('nope'))).toThrow(ValidationError);
   });
 });
+
+describe('HttpClient charset and remember', () => {
+  it('falls back to UTF-8 for unknown charsets', async () => {
+    const f = (async () => new Response('héllo', { headers: { 'content-type': 'text/plain; charset=bogus-xx' } })) as typeof fetch;
+    const http = new HttpClient({ fetch: f, minIntervalMs: 0 });
+    expect(await http.getText('https://example.test/x')).toBe('héllo');
+  });
+
+  it('remember() memoises and respects ttl 0', async () => {
+    const http = new HttpClient({ minIntervalMs: 0 });
+    let n = 0;
+    const produce = async () => String(++n);
+    expect(await http.remember('k', 1000, produce)).toBe('1');
+    expect(await http.remember('k', 1000, produce)).toBe('1');
+    expect(await http.remember('k', 0, produce)).toBe('2');
+    expect(http.defaultCacheTtlMs).toBe(300000);
+    const off = new HttpClient({ cache: false });
+    expect(await off.remember('k', 1000, produce)).toBe('3');
+    expect(await off.remember('k', 1000, produce)).toBe('4');
+  });
+});
