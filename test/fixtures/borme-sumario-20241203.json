@@ -1,0 +1,478 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BORME",
+    "fecha_publicacion": "20241203"
+   },
+   "diario": [
+    {
+     "numero": "233",
+     "sumario_diario": {
+      "identificador": "BORME-S-2024-233",
+      "url_pdf": {
+       "szBytes": "184754",
+       "szKBytes": "180",
+       "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-S-2024-233.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "A",
+       "nombre": "SECCIÓN PRIMERA. Empresarios. Actos inscritos",
+       "item": [
+        {
+         "identificador": "BORME-A-2024-233-01",
+         "titulo": "ARABA/ÁLAVA",
+         "url_pdf": {
+          "szBytes": "160110",
+          "szKBytes": "156",
+          "pagina_inicial": "54845",
+          "pagina_final": "54849",
+          "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-A-2024-233-01.pdf"
+         },
+         "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-01",
+         "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-A-2024-233-01"
+        },
+        {
+         "identificador": "BORME-A-2024-233-02",
+         "titulo": "ALBACETE",
+         "url_pdf": {
+          "szBytes": "147320",
+          "szKBytes": "144",
+          "pagina_inicial": "54850",
+          "pagina_final": "54852",
+          "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-A-2024-233-02.pdf"
+         },
+         "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-02",
+         "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-A-2024-233-02"
+        },
+        {
+         "identificador": "BORME-A-2024-233-03",
+         "titulo": "ALICANTE/ALACANT",
+         "url_pdf": {
+          "szBytes": "209403",
+          "szKBytes": "204",
+          "pagina_inicial": "54853",
+          "pagina_final": "54862",
+          "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-A-2024-233-03.pdf"
+         },
+         "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-03",
+         "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-A-2024-233-03"
+        }
+       ]
+      },
+      {
+       "codigo": "B",
+       "nombre": "SECCIÓN PRIMERA. Empresarios. Otros actos publicados en el Registro Mercantil",
+       "item": [
+        {
+         "identificador": "BORME-B-2024-233-08",
+         "titulo": "BARCELONA",
+         "url_pdf": {
+          "szBytes": "138301",
+          "szKBytes": "135",
+          "pagina_inicial": "55151",
+          "pagina_final": "55151",
+          "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-B-2024-233-08.pdf"
+         },
+         "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-B-2024-233-08",
+         "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-B-2024-233-08"
+        },
+        {
+         "identificador": "BORME-B-2024-233-41",
+         "titulo": "SEVILLA",
+         "url_pdf": {
+          "szBytes": "139925",
+          "szKBytes": "137",
+          "pagina_inicial": "55152",
+          "pagina_final": "55152",
+          "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-B-2024-233-41.pdf"
+         },
+         "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-B-2024-233-41",
+         "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-B-2024-233-41"
+        },
+        {
+         "identificador": "BORME-B-2024-233-47",
+         "titulo": "VALLADOLID",
+         "url_pdf": {
+          "szBytes": "138319",
+          "szKBytes": "135",
+          "pagina_inicial": "55153",
+          "pagina_final": "55153",
+          "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-B-2024-233-47.pdf"
+         },
+         "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-B-2024-233-47",
+         "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-B-2024-233-47"
+        }
+       ]
+      },
+      {
+       "codigo": "C",
+       "nombre": "SECCIÓN SEGUNDA. Anuncios y avisos legales",
+       "apartado": [
+        {
+         "codigo": "002",
+         "nombre": "CONVOCATORIAS DE JUNTAS",
+         "item": [
+          {
+           "identificador": "BORME-C-2024-6573",
+           "titulo": "AMPER INGENIO 3000, S.L. (EN LIQUIDACIÓN)",
+           "url_pdf": {
+            "szBytes": "133901",
+            "szKBytes": "131",
+            "pagina_inicial": "8104",
+            "pagina_final": "8104",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6573.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6573",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6573"
+          },
+          {
+           "identificador": "BORME-C-2024-6574",
+           "titulo": "ATLAS PARK, S.A.",
+           "url_pdf": {
+            "szBytes": "139645",
+            "szKBytes": "136",
+            "pagina_inicial": "8105",
+            "pagina_final": "8106",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6574.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6574",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6574"
+          },
+          {
+           "identificador": "BORME-C-2024-6575",
+           "titulo": "HOTEL ANGELA S.A",
+           "url_pdf": {
+            "szBytes": "132894",
+            "szKBytes": "130",
+            "pagina_inicial": "8107",
+            "pagina_final": "8107",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6575.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6575",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6575"
+          },
+          {
+           "identificador": "BORME-C-2024-6576",
+           "titulo": "NEWS URGENT, S.L.",
+           "url_pdf": {
+            "szBytes": "133440",
+            "szKBytes": "130",
+            "pagina_inicial": "8108",
+            "pagina_final": "8108",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6576.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6576",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6576"
+          },
+          {
+           "identificador": "BORME-C-2024-6577",
+           "titulo": "ORION ENERGY ER, S.L.",
+           "url_pdf": {
+            "szBytes": "134942",
+            "szKBytes": "132",
+            "pagina_inicial": "8109",
+            "pagina_final": "8109",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6577.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6577",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6577"
+          },
+          {
+           "identificador": "BORME-C-2024-6578",
+           "titulo": "PAN DOCK, S.A.",
+           "url_pdf": {
+            "szBytes": "138535",
+            "szKBytes": "135",
+            "pagina_inicial": "8110",
+            "pagina_final": "8111",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6578.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6578",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6578"
+          },
+          {
+           "identificador": "BORME-C-2024-6579",
+           "titulo": "ROSEL IBIZA, S.L.",
+           "url_pdf": {
+            "szBytes": "132287",
+            "szKBytes": "129",
+            "pagina_inicial": "8112",
+            "pagina_final": "8112",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6579.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6579",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6579"
+          }
+         ]
+        },
+        {
+         "codigo": "003",
+         "nombre": "FUSIONES Y ABSORCIONES DE EMPRESAS",
+         "item": [
+          {
+           "identificador": "BORME-C-2024-6580",
+           "titulo": "COAL GESTION, S.L. \r\n(SOCIEDAD ABSORBENTE) \r\nGESTION Y SEGUIMIENTO INMOBILIARIO, S.L.U \r\n(SOCIEDAD ABSORBIDA)",
+           "url_pdf": {
+            "szBytes": "134017",
+            "szKBytes": "131",
+            "pagina_inicial": "8113",
+            "pagina_final": "8113",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6580.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6580",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6580"
+          },
+          {
+           "identificador": "BORME-C-2024-6581",
+           "titulo": "HOME CHEF, SOCIEDAD LIMITADA \r\n(SOCIEDAD ABSORBENTE) \r\nEL REFUGI DEL XEF, SOCIEDAD LIMITADA UNIPERSONAL \r\n(SOCIEDAD ABSORBIDA)",
+           "url_pdf": {
+            "szBytes": "133512",
+            "szKBytes": "130",
+            "pagina_inicial": "8114",
+            "pagina_final": "8114",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6581.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6581",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6581"
+          },
+          {
+           "identificador": "BORME-C-2024-6582",
+           "titulo": "KOENIG & BAUER (ES), S.L.U. (SOCIEDAD ABSORBENTE) \r\nLAUVIC SERVICIO ASISTENCIA TECNICA, S.L.U. (SOCIEDAD ABSORBIDA)",
+           "url_pdf": {
+            "szBytes": "135808",
+            "szKBytes": "133",
+            "pagina_inicial": "8115",
+            "pagina_final": "8115",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6582.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6582",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6582"
+          },
+          {
+           "identificador": "BORME-C-2024-6583",
+           "titulo": "NAVES Y TOCHOS, S.L.U. \r\n(SOCIEDAD ABSORBENTE) \r\n HOTELES MORVEDRA NOU, S.L.U. \r\n(SOCIEDAD ABSORBIDA)",
+           "url_pdf": {
+            "szBytes": "132344",
+            "szKBytes": "129",
+            "pagina_inicial": "8116",
+            "pagina_final": "8116",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6583.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6583",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6583"
+          },
+          {
+           "identificador": "BORME-C-2024-6584",
+           "titulo": "PLANTÍO GESTIÓN 94, S.L. (SOCIEDAD ABSORBENTE) \r\nPLANTÍO PENÍNSULA 48, S.L. Y NUEVO PLANTÍO, S.L. (SOCIEDADES ABSORBIDAS)",
+           "url_pdf": {
+            "szBytes": "134913",
+            "szKBytes": "132",
+            "pagina_inicial": "8117",
+            "pagina_final": "8117",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6584.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6584",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6584"
+          },
+          {
+           "identificador": "BORME-C-2024-6585",
+           "titulo": "SALAZAR HERMANOS, S.A.U. \r\n(SOCIEDAD ABSORBENTE) \r\nY \r\nRIOSAL, S.A.U. \r\n(SOCIEDAD ABSORBIDA)",
+           "url_pdf": {
+            "szBytes": "137583",
+            "szKBytes": "134",
+            "pagina_inicial": "8118",
+            "pagina_final": "8119",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6585.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6585",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6585"
+          },
+          {
+           "identificador": "BORME-C-2024-6586",
+           "titulo": "TATA GASTRONOMICA, S.L. (SOCIEDAD ABSORBENTE) \r\nPURO ASADO, S.L.U. (SOCIEDAD ABSORBIDA)",
+           "url_pdf": {
+            "szBytes": "134973",
+            "szKBytes": "132",
+            "pagina_inicial": "8120",
+            "pagina_final": "8120",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6586.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6586",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6586"
+          },
+          {
+           "identificador": "BORME-C-2024-6587",
+           "titulo": "VOLUMEN , S.A. (SOCIEDAD ABSORBENTE) \r\nLAIPE BLANCO MOBILIARIO DE OFICINAS S.L.U. (SOCIEDAD ABSORBIDA)",
+           "url_pdf": {
+            "szBytes": "133903",
+            "szKBytes": "131",
+            "pagina_inicial": "8121",
+            "pagina_final": "8121",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6587.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6587",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6587"
+          }
+         ]
+        },
+        {
+         "codigo": "004",
+         "nombre": "ESCISIÓN DE EMPRESAS",
+         "item": [
+          {
+           "identificador": "BORME-C-2024-6588",
+           "titulo": "ANGEL VACA, S.L. \r\n(SOCIEDAD SEGREGADA) \r\nFRUTA VIVA FRIO Y SERVICIOS, S.L. \r\n(SOCIEDAD BENEFICIARIA PREEXISTENTE)",
+           "url_pdf": {
+            "szBytes": "134624",
+            "szKBytes": "131",
+            "pagina_inicial": "8122",
+            "pagina_final": "8122",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6588.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6588",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6588"
+          },
+          {
+           "identificador": "BORME-C-2024-6589",
+           "titulo": "EMBALAJES ECHEBERRIA, S.L. \r\n(SOCIEDAD SEGREGADA) \r\nEMBALAJES ECHEBERRIA SOLUCIONES DE EMBALAJE, S.L.U. \r\n(SOCIEDAD BENEFICIARIA)",
+           "url_pdf": {
+            "szBytes": "135124",
+            "szKBytes": "132",
+            "pagina_inicial": "8123",
+            "pagina_final": "8123",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6589.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6589",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6589"
+          },
+          {
+           "identificador": "BORME-C-2024-6590",
+           "titulo": "SOLAER ESPAÑA ENERGÍAS RENOVABLES, S.L.U. \r\nZELESTRA INGENIERÍA, S.L.U. \r\nBOSQUES SOLARES, S.L.U. \r\n(SOCIEDADES SEGREGADAS) \r\nENERGÍAS RENOVABLES SERVICES ARRAMSOM, S.L. \r\n(SOCIEDAD BENEFICIARIA DE NUEVA CONSTITUCIÓN)",
+           "url_pdf": {
+            "szBytes": "138487",
+            "szKBytes": "135",
+            "pagina_inicial": "8124",
+            "pagina_final": "8125",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6590.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6590",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6590"
+          },
+          {
+           "identificador": "BORME-C-2024-6591",
+           "titulo": "TRAVEL&NIGHT, S.L. (SOCIEDAD ESCINDIDA) TRAVEL&NIGHT CONNECT, S.L. TRAVEL&NIGHT, S.L. MYGOCU, S.L. \r\n(SOCIEDADES BENEFICIARIAS)",
+           "url_pdf": {
+            "szBytes": "134238",
+            "szKBytes": "131",
+            "pagina_inicial": "8126",
+            "pagina_final": "8126",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6591.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6591",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6591"
+          }
+         ]
+        },
+        {
+         "codigo": "011",
+         "nombre": "REDUCCIÓN DE CAPITAL",
+         "item": [
+          {
+           "identificador": "BORME-C-2024-6592",
+           "titulo": "CEANVI, S.A.",
+           "url_pdf": {
+            "szBytes": "133373",
+            "szKBytes": "130",
+            "pagina_inicial": "8127",
+            "pagina_final": "8127",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6592.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6592",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6592"
+          },
+          {
+           "identificador": "BORME-C-2024-6593",
+           "titulo": "PPA AND KRAH, S.A.U.",
+           "url_pdf": {
+            "szBytes": "131598",
+            "szKBytes": "129",
+            "pagina_inicial": "8128",
+            "pagina_final": "8128",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6593.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6593",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6593"
+          },
+          {
+           "identificador": "BORME-C-2024-6594",
+           "titulo": "PRODUCTOS PLÁSTICOS ANTICORROSIVOS, S.A.U.",
+           "url_pdf": {
+            "szBytes": "132184",
+            "szKBytes": "129",
+            "pagina_inicial": "8129",
+            "pagina_final": "8129",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6594.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6594",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6594"
+          },
+          {
+           "identificador": "BORME-C-2024-6595",
+           "titulo": "SERVICIOS TURISTICOS ALCUDIA SA",
+           "url_pdf": {
+            "szBytes": "133632",
+            "szKBytes": "131",
+            "pagina_inicial": "8130",
+            "pagina_final": "8130",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6595.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6595",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6595"
+          },
+          {
+           "identificador": "BORME-C-2024-6596",
+           "titulo": "TALLERES GARRIDO DE MOTILLA, S.A.",
+           "url_pdf": {
+            "szBytes": "134002",
+            "szKBytes": "131",
+            "pagina_inicial": "8131",
+            "pagina_final": "8131",
+            "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6596.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6596",
+           "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6596"
+          }
+         ]
+        },
+        {
+         "codigo": "099",
+         "nombre": "OTROS ANUNCIOS Y AVISOS LEGALES",
+         "item": {
+          "identificador": "BORME-C-2024-6597",
+          "titulo": "SANTANDER FACILITY MANAGEMENT ESPAÑA, S.L.U. \r\n(SOCIEDAD ABSORBENTE Y SOCIEDAD BENEFICIARIA) \r\nSANTANDER GLOBAL SERVICES, S.L.U. \r\n(SOCIEDAD ESCINDIDA) \r\nSANTANDER GLOBAL SPORT, S.A.U. \r\n(SOCIEDAD ABSORBIDA",
+          "url_pdf": {
+           "szBytes": "138959",
+           "szKBytes": "136",
+           "pagina_inicial": "8132",
+           "pagina_final": "8133",
+           "texto": "https://www.boe.es/borme/dias/2024/12/03/pdfs/BORME-C-2024-6597.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2024-6597",
+          "url_xml": "https://www.boe.es/diario_borme/xml.php?id=BORME-C-2024-6597"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
