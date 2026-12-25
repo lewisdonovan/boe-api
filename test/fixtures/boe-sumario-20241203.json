@@ -1,0 +1,185 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20241203"
+   },
+   "diario": [
+    {
+     "numero": "291",
+     "sumario_diario": {
+      "identificador": "BOE-S-2024-291",
+      "url_pdf": {
+       "szBytes": "454611",
+       "szKBytes": "444",
+       "texto": "https://www.boe.es/boe/dias/2024/12/03/pdfs/BOE-S-2024-291.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "1",
+       "nombre": "I. Disposiciones generales",
+       "departamento": [
+        {
+         "codigo": "7723",
+         "nombre": "JEFATURA DEL ESTADO",
+         "epigrafe": [
+          {
+           "nombre": "Tratados internacionales",
+           "item": {
+            "identificador": "BOE-A-2024-25134",
+            "control": "2024/18545",
+            "titulo": "Instrumento de ratificación del Acuerdo de asociación estratégica entre la Unión Europea y sus Estados miembros, por una parte, y Japón, por otra, hecho en Tokio el 17 de julio de 2018.",
+            "url_pdf": {
+             "szBytes": "342211",
+             "szKBytes": "334",
+             "pagina_inicial": "164355",
+             "pagina_final": "164370",
+             "texto": "https://www.boe.es/boe/dias/2024/12/03/pdfs/BOE-A-2024-25134.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25134",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-25134"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Moneda metálica. Acuñación",
+           "item": {
+            "identificador": "BOE-A-2024-25135",
+            "control": "2024/18364",
+            "titulo": "Orden ECM/1359/2024, de 26 de noviembre, por la que se acuerda la emisión, acuñación y puesta en circulación de monedas de 2 euro conmemorativas de la Ciudad Vieja de Salamanca.",
+            "url_pdf": {
+             "szBytes": "211811",
+             "szKBytes": "207",
+             "pagina_inicial": "164371",
+             "pagina_final": "164374",
+             "texto": "https://www.boe.es/boe/dias/2024/12/03/pdfs/BOE-A-2024-25135.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25135",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-25135"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2024-25136",
+            "control": "2024/18473",
+            "titulo": "Resolución 400/38511/2024, de 28 de noviembre, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución 400/38452/2024, de 28 de octubre.",
+            "url_pdf": {
+             "szBytes": "191301",
+             "szKBytes": "187",
+             "pagina_inicial": "164375",
+             "pagina_final": "164375",
+             "texto": "https://www.boe.es/boe/dias/2024/12/03/pdfs/BOE-A-2024-25136.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25136",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-25136"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9590",
+         "nombre": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": {
+            "identificador": "BOE-A-2024-25137",
+            "control": "2024/18474",
+            "titulo": "Orden EFD/1360/2024, de 22 de noviembre, por la que, a propuesta de la Consejería de Educación, Ciencia y Universidades de la Comunidad de Madrid, se nombra personal funcionario de carrera en el Cuerpo de Maestros, a personas seleccionadas en el procedimiento selectivo convocado por Resolución de 1 de febrero de 2022.",
+            "url_pdf": {
+             "szBytes": "256829",
+             "szKBytes": "251",
+             "pagina_inicial": "164376",
+             "pagina_final": "164378",
+             "texto": "https://www.boe.es/boe/dias/2024/12/03/pdfs/BOE-A-2024-25137.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25137",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-25137"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2B",
+       "nombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Procedimientos de libre designación",
+           "item": {
+            "identificador": "BOE-A-2024-25147",
+            "control": "2024/18482",
+            "titulo": "Resolución de 25 de noviembre de 2024, de la Dirección de la Agencia Estatal Boletín Oficial del Estado, por la que se declara desierta la convocatoria de libre designación, efectuada por Resolución de 2 de julio de 2024.",
+            "url_pdf": {
+             "szBytes": "192052",
+             "szKBytes": "188",
+             "pagina_inicial": "164407",
+             "pagina_final": "164407",
+             "texto": "https://www.boe.es/boe/dias/2024/12/03/pdfs/BOE-A-2024-25147.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25147",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-25147"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo de Oficiales de Arsenales de la Armada",
+           "item": {
+            "identificador": "BOE-A-2024-25148",
+            "control": "2024/18483",
+            "titulo": "Resolución 400/38499/2024, de 25 de noviembre, de la Subsecretaría, por la que se modifica la Resolución 400/38456/2024, de 30 de octubre, por la que se publica la relación de aspirantes que han superado el proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Oficiales de Arsenales de la Armada, convocado por Resolución 400/38488/2023, de 14 de diciembre.",
+            "url_pdf": {
+             "szBytes": "273866",
+             "szKBytes": "267",
+             "pagina_inicial": "164408",
+             "pagina_final": "164411",
+             "texto": "https://www.boe.es/boe/dias/2024/12/03/pdfs/BOE-A-2024-25148.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25148",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-25148"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
