@@ -1,0 +1,47 @@
+[
+ {
+  "Id": 24077,
+  "Nombre": "Índice general nacional. Series desde enero de 1961",
+  "Codigo": "NAC",
+  "FK_Periodicidad": 1,
+  "FK_Publicacion": 8,
+  "FK_Periodo_ini": 1,
+  "Anyo_Periodo_ini": "1961",
+  "FechaRef_fin": "null",
+  "Ultima_Modificacion": "Tue Dec 15 09:00:00 CET 2026"
+ },
+ {
+  "Id": 24080,
+  "Nombre": "Índice nacionales de grupos ECOICOP. Series desde enero de 1993",
+  "Codigo": "NAC",
+  "FK_Periodicidad": 1,
+  "FK_Publicacion": 8,
+  "FK_Periodo_ini": 1,
+  "Anyo_Periodo_ini": "1993",
+  "FechaRef_fin": "null",
+  "Ultima_Modificacion": "Thu Jan 15 09:00:00 CET 2026"
+ },
+ {
+  "Id": 35083,
+  "Nombre": "Índices nacionales: Componentes para el análisis de la COVID-19",
+  "Codigo": "2016_NAC",
+  "FK_Periodicidad": 1,
+  "FK_Publicacion": 8,
+  "FK_Periodo_ini": 1,
+  "Anyo_Periodo_ini": "2017",
+  "FechaRef_fin": "null",
+  "Ultima_Modificacion": "Fri Jan 14 09:00:00 CET 2022"
+ },
+ {
+  "Id": 53458,
+  "Nombre": "Índices por comunidades autónomas de subgrupos",
+  "Codigo": "2025-COICOP2018_NAC-CCAA",
+  "FK_Periodicidad": 1,
+  "FK_Publicacion": 8,
+  "FK_Periodo_ini": 1,
+  "Anyo_Periodo_ini": "2015",
+  "FK_Periodo_fin": 11,
+  "Anyo_Periodo_fin": "2026",
+  "Ultima_Modificacion": "Tue Dec 15 09:00:00 CET 2026"
+ }
+]
