@@ -1,0 +1,20 @@
+name: Smoke test (live network)
+# Manual only. Calls the real BOE, BORME and INE APIs (and AEMET if the AEMET_API_KEY secret is set).
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run smoke
+        env:
+          AEMET_API_KEY: ${{ secrets.AEMET_API_KEY }}

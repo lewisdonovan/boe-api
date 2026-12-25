@@ -1,0 +1,39 @@
+name: Release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: release
+  cancel-in-progress: false
+permissions:
+  contents: write # tags and GitHub releases
+  issues: write
+  pull-requests: write
+  id-token: write # npm trusted publishing (OIDC) and provenance
+jobs:
+  release:
+    # Automatic releases on every merge start once the repository variable RELEASE_ENABLED is "true".
+    # The first release is started by hand with "Run workflow". See RELEASING.md.
+    if: github.event_name == 'workflow_dispatch' || vars.RELEASE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm install -g npm@11
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run test:coverage
+      - run: npm audit signatures
+      - run: npx semantic-release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Only needed for the very first publish. After that, trusted publishing (OIDC) takes over.
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
