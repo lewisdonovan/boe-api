@@ -1,0 +1,30 @@
+[
+  {
+    "origen": { "productor": "Agencia Estatal de Meteorología - AEMET. Gobierno de España", "web": "https://www.aemet.es", "copyright": "© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma.", "notaLegal": "https://www.aemet.es/es/nota_legal" },
+    "elaborado": "2026-12-25T06:00:00",
+    "nombre": "Madrid",
+    "provincia": "Madrid",
+    "prediccion": {
+      "dia": [
+        {
+          "fecha": "2026-12-25T00:00:00",
+          "probPrecipitacion": [{ "value": 0, "periodo": "00-24" }, { "value": 5, "periodo": "00-12" }],
+          "estadoCielo": [{ "value": "12", "periodo": "00-24", "descripcion": "Poco nuboso" }],
+          "viento": [{ "direccion": "N", "velocidad": 10, "periodo": "00-24" }],
+          "temperatura": { "maxima": 11, "minima": 1, "dato": [{ "value": 3, "hora": 6 }, { "value": 10, "hora": 12 }] },
+          "sensTermica": { "maxima": 10, "minima": 0 },
+          "humedadRelativa": { "maxima": 90, "minima": 40 },
+          "uvMax": 2
+        },
+        {
+          "fecha": "2026-12-26T00:00:00",
+          "probPrecipitacion": [{ "value": 40, "periodo": "00-24" }],
+          "estadoCielo": [{ "value": "46", "periodo": "00-24", "descripcion": "Cubierto con lluvia" }],
+          "temperatura": { "maxima": 9, "minima": 4 }
+        }
+      ]
+    },
+    "id": 28079,
+    "version": 1.0
+  }
+]

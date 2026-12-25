@@ -19,3 +19,14 @@ export { MemoryCache, FileCache } from './cache.js';
 export type { CacheStore } from './cache.js';
 export { BoeApiError, HttpError, NotFoundError, ParseError, ValidationError } from './errors.js';
 export type { DateInput } from './dates.js';
+export { AemetClient, AEMET_BASE_URL, aemetNumber } from './aemet.js';
+export type {
+  AemetDailyClimate,
+  AemetForecastDay,
+  AemetMunicipalityForecast,
+  AemetMunicipality,
+  AemetObservation,
+  AemetOptions,
+  AemetPeriodValue,
+  AemetStation,
+} from './aemet.js';

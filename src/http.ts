@@ -89,6 +89,23 @@ export class HttpClient {
     }
   }
 
+  /** Memoise an async computation in the cache store. Used for multi-step APIs (e.g. AEMET). */
+  async remember(key: string, ttlMs: number, produce: () => Promise<string>): Promise<string> {
+    const ttl = ttlMs;
+    if (this.cache && ttl > 0) {
+      const hit = await this.cache.get(key);
+      if (hit !== undefined) return hit;
+    }
+    const value = await produce();
+    if (this.cache && ttl > 0) await this.cache.set(key, value, ttl);
+    return value;
+  }
+
+  /** The configured default cache TTL, for callers that build their own cache keys. */
+  get defaultCacheTtlMs(): number {
+    return this.cacheTtlMs;
+  }
+
   private withRateLimit<T>(task: () => Promise<T>): Promise<T> {
     const run = async () => {
       const wait = this.lastStart + this.minIntervalMs - this.now();
@@ -113,7 +130,7 @@ export class HttpClient {
       let retryAfterMs: number | undefined;
       try {
         const res = await this.fetchImpl(url, { headers, signal: AbortSignal.timeout(this.timeoutMs) });
-        const body = await res.text();
+        const body = await decodeBody(res);
         if (res.ok) return body;
         if (res.status === 404) throw new NotFoundError(notFound ?? `Not found: ${url}`, url);
         failure = new HttpError(res.status, url, body.slice(0, 500));
@@ -139,4 +156,16 @@ function parseRetryAfter(value: string | null): number | undefined {
   const seconds = Number(value);
   if (Number.isFinite(seconds)) return Math.min(seconds * 1000, 30_000);
   return undefined;
+}
+
+/** Decode the body using the charset of the response (AEMET answers in ISO-8859-15), UTF-8 by default. */
+async function decodeBody(res: Response): Promise<string> {
+  const charset = /charset=([\w-]+)/i.exec(res.headers.get('content-type') ?? '')?.[1]?.toLowerCase();
+  if (!charset || charset === 'utf-8' || charset === 'utf8') return res.text();
+  const bytes = await res.arrayBuffer();
+  try {
+    return new TextDecoder(charset).decode(bytes);
+  } catch {
+    return new TextDecoder('utf-8').decode(bytes);
+  }
 }

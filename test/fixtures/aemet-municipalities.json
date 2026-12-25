@@ -1,0 +1,6 @@
+[
+  { "id": "id28079", "nombre": "Madrid", "latitud_dec": "40.4165", "longitud_dec": "-3.7026", "capital": "Madrid", "num_hab": "3305408" },
+  { "id": "id08019", "nombre": "Barcelona", "latitud_dec": "41.3874", "longitud_dec": "2.1686", "capital": "Barcelona", "num_hab": "1636193" },
+  { "id": "id41091", "nombre": "Sevilla", "latitud_dec": "37.3891", "longitud_dec": "-5.9845", "capital": "Sevilla", "num_hab": "684234" },
+  { "id": "id46250", "nombre": "València", "latitud_dec": "39.4699", "longitud_dec": "-0.3763", "capital": "València", "num_hab": "800215" }
+]

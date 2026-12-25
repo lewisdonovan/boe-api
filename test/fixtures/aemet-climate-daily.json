@@ -1,0 +1,4 @@
+[
+  { "fecha": "2026-12-01", "indicativo": "3195", "nombre": "MADRID, RETIRO", "provincia": "MADRID", "altitud": "667", "tmed": "7,5", "prec": "0,0", "tmin": "3,1", "horatmin": "07:10", "tmax": "11,9", "horatmax": "14:30", "velmedia": "2,2", "racha": "8,9", "presMax": "941,6", "presMin": "939,8" },
+  { "fecha": "2026-12-02", "indicativo": "3195", "nombre": "MADRID, RETIRO", "provincia": "MADRID", "tmed": "6,0", "prec": "Ip", "tmin": "2,0", "tmax": "10,0" }
+]

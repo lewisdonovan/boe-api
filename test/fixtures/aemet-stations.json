@@ -1,0 +1,5 @@
+[
+  { "latitud": "402433N", "provincia": "MADRID", "altitud": "667", "indicativo": "3195", "nombre": "MADRID, RETIRO", "indsinop": "08222", "longitud": "034039W" },
+  { "latitud": "411716N", "provincia": "BARCELONA", "altitud": "6", "indicativo": "0076", "nombre": "BARCELONA AEROPUERTO", "indsinop": "08181", "longitud": "020410E" },
+  { "latitud": "374223N", "provincia": "SEVILLA", "altitud": "34", "indicativo": "5783", "nombre": "SEVILLA AEROPUERTO", "indsinop": "08391", "longitud": "045342W" }
+]
