@@ -1,0 +1,50 @@
+[
+ {
+  "Id": 6,
+  "Cod_IOE": "30211",
+  "Nombre": "Índice de Coste Laboral Armonizado",
+  "Descripcion": "El Indice de Coste Laboral Armonizado es una operación estadística continua de periodicidad trimestral cuyo objetivo fundamental es proporcionar una medida común, comparable y oportuna de los costes laborales para toda la Unión Europea, que permita un seguimiento de la evolución de dichos costes laborales.\nPara la obtención del índice de costes laborales armonizado se utiliza el índice Laspeyres, encadenado anualmente y basado en una estructura fija de la actividad económica, desglosada por secciones de la CNAE-09. Se calculan índices para las siguientes variables por hora efectiva de trabajo: el coste laboral total, coste salarial total, otros costes y el coste laboral excluyendo pagos extraordinarios y atrasos.",
+  "Codigo": "ICLA",
+  "Url": "/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736053992&idp=1254735976596"
+ },
+ {
+  "Id": 7,
+  "Cod_IOE": "30168",
+  "Nombre": "Estadística de Transmisión de Derechos de la Propiedad",
+  "Descripcion": "La Estadística de Transmisiones de Derechos de la Propiedad ofrece información sobre transmisiones de derechos de la propiedad, es decir, sobre el número de derechos sobre bienes inmuebles trasmitidos durante el mes de referencia, a nivel nacional, por provincias y comunidades autónomas.\nToda esta información se desagrega en base a diversas variables como el título de adquisición o la naturaleza de la finca.\nLa información sobre transmisiones de derechos de la propiedad se obtiene a partir de la información contenida en los Registros de la Propiedad de todo el territorio nacional.",
+  "Codigo": "ETDP",
+  "Url": "/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736171438&idp=1254735576606"
+ },
+ {
+  "Id": 8,
+  "Cod_IOE": "30243",
+  "Nombre": "Censos de Población y Viviendas",
+  "Descripcion": "Censo de Población y Viviendas 2021\nEl Censo de Población es una operación estadística que tiene como objetivos:\nRecuento de la población y los hogares .\nEl Censo de Población determina el número de habitantes de España y de todas sus divisiones administrativas (las comunidades autónomas, provincias, municipios e incluso distritos y secciones censales) a 1 de enero de 2021. Esta operación va dirigida a las personas que residen en viviendas (ya sean viviendas familiares convencionales o alojamientos) o en establecimientos colectivos (hoteles, residencias, asilos...).\nConocimiento de la estructura de la población y los hogares .\nEl Censo de Población no solo cuenta el número de habitantes sino que investiga, para cada uno de ellos, una serie de características demográficas, culturales, económicas y sociales y proporciona una imagen de la estructura de la población.\nEl Censo de Viviendas es una operación estadística que tiene como objetivo determinar, a 1 de enero de 2021, los distintos tipos de lugares destinados a habitación humana que han sido concebidos como tales (viviendas familiares y colectivas) y a enumerar aquellos que no habiendo sido concebidos para este fin, tiene sin embargo ese uso (alojamientos). Además, deberá proporcionar información detallada de las características más importantes de las viviendas, así como de los edificios donde se encuentran.\nAmbos censos sirven también para atender las necesidades estadísticas de ámbito internacional Los organismos internacionales solicitan información de los diferentes países para elaborar sus estadísticas demográficas y sociales, siendo los Censos una de las principales fuentes utilizadas.\nEn el caso de los Censos 2021 la principal novedad metodológica es que su elaboración está basada, fundamentalmente, en el aprovechamiento de registros administrativos.\nA grandes rasgos puede decirse que se integran datos de Padrón con fuentes administrativas de carácter laboral, educativo, tributario, extranjería...de manera que, a partir de la información contenida en los distintos registros se puedan construir casi todas las variables que se estudiaron en el Censo de 2011.",
+  "Codigo": "CENSOPV",
+  "Url": "/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177108&idp=1254735572981"
+ },
+ {
+  "Id": 10,
+  "Cod_IOE": "30256",
+  "Nombre": "Indicadores Urbanos",
+  "Descripcion": "La Operación Estadística \" Indicadores Urbanos\" es una adaptación a nivel nacional del proyecto europeo Urban Audit (actualmente llamado Data Collection for City and Subnational Statistcs), promovido por la Dirección General de Política Regional y Urbana de la Comisión Europea (DG Regio), en colaboración con Eurostat. Se basa en una recopilación de datos, proporcionando información y mediciones comparables sobre los diferentes aspectos de la calidad de la vida urbana en las ciudades.\nEl objetivo final del Proyecto es contribuir a la mejora de la calidad de la vida urbana: favorece al intercambio de experiencias entre ciudades europeas; ayuda a identificar las mejores prácticas; facilita la evaluación comparativa a nivel europeo y proporciona información sobre la dinámica dentro de las ciudades y con su entorno.\nEn el ámbito del proyecto europeo, se empezaron obteniendo más de 300 variables objetivas, que abarcaban 9 dominios o componentes del nivel de vida: demografía, aspectos sociales, aspectos económicos, participación social, educación y formación, medio ambiente, comunicación y transporte, sociedad de la información y cultura y ocio. El alcance del Proyecto es muy amplio, recogiendo información no sólo para ciudades sino también para grandes áreas metropolitanas en torno a dichas ciudades así como a nivel de distritos o similares dentro de las mismas.\nEl proyecto Urban Audit requiere que el INE recopile y suministre a Eurostat una amplia gama de variables sobre la situación económica, demográfica y social de la mayoría de las ciudades (municipios) españolas de tamaño medio y grande.\nActualmente, Urban Audit incluye 144 indicadores, derivados de las variables recogidas por el Sistema Estadístico Europeo. No obstante, la difusión a través de la página web del INE se limita a una selección de 49 indicadores, que se actualizan anualmente.\nDesde el punto de vista territorial, en 2025 se actualizaron las Ciudades, Conurbaciones y Áreas Urbanas Funcionales, de acuerdo con la delimitación establecida por Eurostat. Asimismo, se ha revisado la composición del nivel submunicipal, conforme al seccionado vigente a 1 de enero de 2024, y la lista de municipios de más de 20.000 habitantes con la misma fecha de referencia.",
+  "Codigo": "UA",
+  "Url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176957&idp=1254735976608"
+ },
+ {
+  "Id": 14,
+  "Cod_IOE": "30182",
+  "Nombre": "Índices de Precios del Sector Servicios",
+  "Descripcion": "Los índices de precios del sector servicios tienen como objetivo medir la evolución de los precios de los servicios suministrados a las empresas y a los hogares conjuntamente, desde el lado de la oferta, para determinadas actividades de este sector.",
+  "Codigo": "IPS",
+  "Url": "/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176864&idp=1254735576778"
+ },
+ {
+  "Id": 15,
+  "Cod_IOE": "30457",
+  "Nombre": "Índice de Precios de la Vivienda (IPV)",
+  "Descripcion": "El Índice de Precios de Vivienda (IPV) tiene como objetivo medir la evolución del precio de compraventa de las viviendas libres adquiridas por los hogares residentes y no residentes en España.",
+  "Codigo": "IPV",
+  "Url": "/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736152838&idp=1254735976607"
+ }
+]

@@ -30,3 +30,5 @@ export type {
   AemetPeriodValue,
   AemetStation,
 } from './aemet.js';
+export { IneClient, INE_BASE_URL } from './ine.js';
+export type { IneDataOptions, IneDataPoint, IneOperation, IneSeries, IneSeriesInfo, IneTable } from './ine.js';
