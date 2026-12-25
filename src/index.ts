@@ -32,3 +32,7 @@ export type {
 } from './aemet.js';
 export { IneClient, INE_BASE_URL } from './ine.js';
 export type { IneDataOptions, IneDataPoint, IneOperation, IneSeries, IneSeriesInfo, IneTable } from './ine.js';
+export { createBoeApi } from './clients.js';
+export type { BoeApi, BoeApiOptions } from './clients.js';
+export { TOOLS } from './tools.js';
+export type { ToolDef, Source } from './tools.js';
