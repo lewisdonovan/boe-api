@@ -26,14 +26,13 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - run: npm install -g npm@11
+      - run: npm install -g npm@latest
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run test:coverage
       - run: npm audit signatures
+      - run: npm run build
       - run: npx semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Only needed for the very first publish. After that, trusted publishing (OIDC) takes over.
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
