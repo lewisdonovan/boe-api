@@ -83,7 +83,8 @@
     "test:coverage": "vitest run --coverage",
     "smoke": "node scripts/smoke.mjs",
     "check": "npm run lint && npm run typecheck && npm run test:coverage && npm run build",
-    "release": "semantic-release"
+    "release": "semantic-release",
+    "prepack": "npm run build"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
