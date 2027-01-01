@@ -89,7 +89,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/npm": "^13.0.0",
+    "@semantic-release/npm": "^14.0.1",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.17.0",
